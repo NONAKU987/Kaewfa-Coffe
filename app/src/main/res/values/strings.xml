@@ -21,4 +21,18 @@
     <string name="already_have_an_account2">Already have an account ?</string>
     <string name="Login">Login</string>
     <string name="Sign_up">Sign up</string>
+    <string name="muwiflu">muwiflu</string>
+    <string name="search_keywords">Search keywords..</string>
+    <string name="search_history">Search History</string>
+    <string name="clear">clear</string>
+    <string name="notifications">Notifications</string>
+    <string name="muwich">muwich</string>
+    <string name="uapah">uapah</string>
+    <string name="fruits">Fruits</string>
+    <string name="mujiflu">mujiflu</string>
+    <string name="scan_qr_code">Scan QR code</string>
+    <string name="_55">฿ 55</string>
+    <string name="milk_green_tea">Milk Green Tea</string>
+    <string name="Milk_green_tea">Milk Green Tea</string>
+
 </resources>

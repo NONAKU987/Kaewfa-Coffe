@@ -1,10 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-    <style name="Theme.YourAppName" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary"></item>
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorPrimaryDark">#3700B3</color>
+    <color name="colorAccent">#03DAC5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="bottom_nav_item_colors">#7F7F7F</color>
 
-    </style>
+<style name="ChipStyle" parent="Widget.AppCompat.TextView">
+    <item name="android:layout_width">wrap_content</item>
+    <item name="android:layout_height">wrap_content</item>
+    <item name="android:background">@drawable/rounded_chip</item>
+    <item name="android:textColor">@android:color/black</item>
+    <item name="android:textSize">14sp</item>
+    <item name="android:paddingStart">12dp</item>
+    <item name="android:paddingEnd">12dp</item>
+    <item name="android:paddingTop">8dp</item>
+    <item name="android:paddingBottom">8dp</item>
+    <item name="android:layout_marginEnd">8dp</item>
+    <item name="android:layout_marginBottom">8dp</item>
+</style>
 
+<style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+    <item name="colorPrimary">#6200EE</item>
+    <item name="colorPrimaryDark">#3700B3</item>
+    <item name="colorAccent">#03DAC5</item>
+</style>
 </resources>
